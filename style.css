@@ -1,0 +1,17 @@
+@font-face{font-family:Barlow;font-weight:400;src:url(fonts/Barlow-Regular.ttf)}
+@font-face{font-family:Barlow;font-weight:500;src:url(fonts/Barlow-Medium.ttf)}
+@font-face{font-family:Barlow;font-weight:600;src:url(fonts/Barlow-SemiBold.ttf)}
+@font-face{font-family:"Barlow Condensed";font-weight:600;src:url(fonts/BarlowCondensed-SemiBold.ttf)}
+@font-face{font-family:"Barlow Condensed";font-weight:800;src:url(fonts/BarlowCondensed-ExtraBold.ttf)}
+:root{color-scheme:light dark;--fond:#ffe14d;--encre:#161817;--lien:#161817;--titre:"Barlow Condensed",Barlow,sans-serif}
+@media(prefers-color-scheme:dark){:root{--fond:#161817;--encre:#eceeea;--lien:#ffe14d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font:18px/1.6 Barlow,system-ui,sans-serif}
+main,footer{max-width:42rem;margin:auto;padding:0 24px}
+main{padding-top:64px;padding-bottom:56px}
+.marque{display:block;width:72px;margin:0 0 28px -8px}
+h1{font:800 clamp(44px,10vw,76px)/1 var(--titre);margin:0 0 20px;letter-spacing:-.01em}
+h2{font:700 26px/1.2 var(--titre);margin:40px 0 8px}
+p{margin:0 0 14px}a{color:var(--lien);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--encre);outline-offset:3px}
+footer{border-top:2px solid var(--encre);padding-block:20px 48px;display:flex;flex-wrap:wrap;gap:6px 24px}
